@@ -1,35 +1,41 @@
 \begin{figure}
 \centering
-\begin{subfigure}[b]{0.48\linewidth}
+% graphics and subcaptions in separate rows, to bottom-align graphics and top-align subcaptions
+\raisebox{-12.5pt}[\height][0pt]{\includegraphics[angle=90,width=0.48\linewidth]{binder/binder/teeplots/hue=sites+viz=fate-yield-plot+x=fate+y=new-tasks-yielded+ext=.pdf}}% angle undoes page rotation added by ci ghostscript; lowered so x axis lines up with panel b, zero depth so subcaptions stay put
+\hfill
+\includegraphics[width=0.48\linewidth]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=exapted-coding-sites+ext=.pdf}
+
+\vspace{-2.5ex}
+
+\begin{subfigure}[t]{0.48\linewidth}
   \centering
-  \includegraphics[angle=90,width=\linewidth]{binder/binder/teeplots/hue=sites+viz=fate-yield-plot+x=fate+y=new-tasks-yielded+ext=.pdf}% undo page rotation added by ci ghostscript
-  \vspace{-2.5ex}
   \caption{\footnotesize TODO}
   \label{fig:enrichment:fate}
 \end{subfigure}%
 \hfill
-\begin{subfigure}[b]{0.48\linewidth}
+\begin{subfigure}[t]{0.48\linewidth}
   \centering
-  \includegraphics[width=\linewidth]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=exapted-coding-sites+ext=.pdf}
-  \vspace{-2.5ex}
   \caption{\footnotesize TODO}
   \label{fig:enrichment:exapted}
 \end{subfigure}
 
 \vspace{1ex}
 
-\begin{subfigure}[t]{0.451\linewidth}% [t] aligns graphic bottoms, independent of caption length
+% graphics and subcaptions in separate rows, to bottom-align graphics and top-align subcaptions
+\includegraphics[width=0.451\linewidth]{binder/binder/teeplots/hue=coding-site+viz=site-kind-plot+x=components+y=excess-duplications+ext=.pdf}%
+\hfill
+\raisebox{-2.9pt}{\includegraphics[width=0.509\linewidth,trim={0 0 0 0.22in},clip]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=independent-coding-sites+ext=.pdf}}% key shared with panel b; lowered so x axis lines up with panel c
+
+\vspace{-2.5ex}
+
+\begin{subfigure}[t]{0.451\linewidth}
   \centering
-  \includegraphics[width=\linewidth]{binder/binder/teeplots/hue=coding-site+viz=site-kind-plot+x=components+y=excess-duplications+ext=.pdf}
-  \vspace{-2.5ex}
   \caption{\footnotesize TODO}
   \label{fig:enrichment:excess}
 \end{subfigure}%
 \hfill
 \begin{subfigure}[t]{0.509\linewidth}
   \centering
-  \raisebox{-2.9pt}{\includegraphics[width=\linewidth,trim={0 0 0 0.22in},clip]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=independent-coding-sites+ext=.pdf}}% key shared with panel b; lowered so x axis lines up with panel c
-  \vspace{-2.5ex}
   \caption{\footnotesize TODO}
   \label{fig:enrichment:independent}
 \end{subfigure}
