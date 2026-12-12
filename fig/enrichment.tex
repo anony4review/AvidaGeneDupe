@@ -19,26 +19,26 @@
   \label{fig:enrichment:exapted}
 \end{subfigure}
 
-\vspace{1ex}
+\vspace{3ex}
 
 % graphics and subcaptions in separate rows, to bottom-align graphics and top-align subcaptions
-\includegraphics[width=0.451\linewidth]{binder/binder/teeplots/hue=coding-site+viz=site-kind-plot+x=components+y=excess-duplications+ext=.pdf}%
+\raisebox{-2.9pt}{\includegraphics[width=0.509\linewidth,trim={0 0 0 0.22in},clip]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=independent-coding-sites+ext=.pdf}}% key shared with panel b
 \hfill
-\raisebox{-2.9pt}{\includegraphics[width=0.509\linewidth,trim={0 0 0 0.22in},clip]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=independent-coding-sites+ext=.pdf}}% key shared with panel b; lowered so x axis lines up with panel c
+\raisebox{12.7pt}{\includegraphics[width=0.451\linewidth,trim={0 0 0 18pt},clip]{binder/binder/teeplots/viz=lineage-pairs-plot+x=coding-site+y=excess-duplications+ext=.pdf}}% raised so x axis lines up with panel c; empty top trimmed
 
 \vspace{-4.5ex}
 
-\begin{subfigure}[t]{0.451\linewidth}
-  \centering
-  \caption{\footnotesize among coding sites for novel 4/5-NAND tasks, those without active coding overlap between tasks show more slip-duplication
-  }
-  \label{fig:enrichment:excess}
-\end{subfigure}%
-\hfill
 \begin{subfigure}[t]{0.509\linewidth}
   \centering
   \caption{\footnotesize under slip-duplication, new 4-NAND tasks recruit more coding sites decoupled from coding for other tasks (cf. long-ancestor control)}
   \label{fig:enrichment:independent}
+\end{subfigure}%
+\hfill
+\begin{subfigure}[t]{0.451\linewidth}
+  \centering
+  \caption{\footnotesize among earlier coding sites exapted to novel 4-NAND tasks, those free from multi-task coding overlap underwent more duplication
+  }
+  \label{fig:enrichment:excess}
 \end{subfigure}
 
 \vspace{2ex}
