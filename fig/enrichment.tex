@@ -18,7 +18,7 @@
 
 \vspace{1ex}
 
-\begin{subfigure}[b]{0.451\linewidth}
+\begin{subfigure}[t]{0.451\linewidth}% [t] aligns graphic bottoms, independent of caption length
   \centering
   \includegraphics[width=\linewidth]{binder/binder/teeplots/hue=coding-site+viz=site-kind-plot+x=components+y=excess-duplications+ext=.pdf}
   \vspace{-2.5ex}
@@ -26,9 +26,9 @@
   \label{fig:enrichment:excess}
 \end{subfigure}%
 \hfill
-\begin{subfigure}[b]{0.509\linewidth}
+\begin{subfigure}[t]{0.509\linewidth}
   \centering
-  \includegraphics[width=\linewidth,trim={0 0 0 0.22in},clip]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=independent-coding-sites+ext=.pdf}% key shared with panel b
+  \raisebox{-2.9pt}{\includegraphics[width=\linewidth,trim={0 0 0 0.22in},clip]{binder/binder/teeplots/hue=treatment+viz=treatment-line-plot+x=components+y=independent-coding-sites+ext=.pdf}}% key shared with panel b; lowered so x axis lines up with panel c
   \vspace{-2.5ex}
   \caption{\footnotesize TODO}
   \label{fig:enrichment:independent}
