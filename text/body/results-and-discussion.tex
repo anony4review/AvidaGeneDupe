@@ -100,27 +100,35 @@ Sequence order of inserts notably affected genome expansion, with \textit{slip-d
 
 Thus far, we have established that content of duplicative inserts can promote evolution of novel traits, with this effect biasing toward complex traits.
 % We next sought to characterize aspects of genetic architecture through which slip duplication drives adaptation.
-We next sought to test whether duplicated genetic material itself was helping to code for adaptive traits.
+We next sought to test how duplicated genetic material itself contributes to new adaptive traits.
 
-To address the question, we measured whether sites coding for adaptive traits in final dominant genomes had undergone more duplication over their lineage history than other genome sites.
+To address this question, we traced individual genome sites along final dominant lineages, matching slip-duplicated insertions to their source sites.
+We began by investigating the exaptation of coding sites to novel tasks, asking whether amplification of these coding sites by duplication also amplifed their contribution to subsequent novel tasks.
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L5437-L5446
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L5553-L5591
+In slip-duplicate lineages, new coding sites that were subsequently duplicated once or multiple times went on to code for more novel tasks than those never duplicated (two-tailed sign tests paired by lineage, Holm-corrected; both $p < 0.001$; Figure \ref{fig:enrichment:fate}).
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L5727-L5760
+Both before and after duplication, exaptation of coding sites substantially outpaced that of comparator noncoding sites (two-tailed sign tests paired by lineage, Holm-corrected; all $p < 0.001$; Figure \ref{fig:enrichment:fate}), consistent with existing functionality serving as a building block for new traits \citep{Jacob1977,Lenski2003Evolutionary}.
+We thus find slip duplication to amplify the doswnstream impact of individual functional building blocks.
 
-% MAM: checked, Dec 9 2026
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/d5ef273aaccb8a5815c52c8f8cbcc9643c37c353/binder/hard-task-gain3.ipynb?plain=1#L2085-L2087
-For the simplest available tasks requiring only one NAND component, we did not detect excess duplications in task coding site histories ($p=0.20$; Figure \ref{fig:potentiation}).
-% MAM: checked, Dec 9 2026
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/d5ef273aaccb8a5815c52c8f8cbcc9643c37c353/binder/hard-task-gain3.ipynb?plain=1#L2085-L2091
-For higher-complexity tasks, however, coding site histories did exhibit heavier duplication relative to typical sites outside the core copy loop (two-tailed Wilcoxon signed-rank tests, Holm-corrected across 5 complexity classes, $p=0.047$, $p=0.0031$, $p<0.001$, and $p<0.001$; Figure \ref{fig:potentiation});
-% MAM: checked, Dec 7 2026
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/64532d6a5d34e313ca8f1d4e7493c9614d8c5213/binder/hard-task-gain3.ipynb?plain=1#L1111-L1116
-median slip-insert enrichment values were $1.05\times$, $1.11\times$, $1.14\times$, and $1.14\times$ for 2-, 3-, 4-, and 5-NAND traits, respectively.
-% MAM: checked, Dec 9 2026
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/d5ef273aaccb8a5815c52c8f8cbcc9643c37c353/binder/hard-task-gain3.ipynb?plain=1#L2471
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/d5ef273aaccb8a5815c52c8f8cbcc9643c37c353/binder/hard-task-gain3.ipynb?plain=1#L2477-L2478
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/d5ef273aaccb8a5815c52c8f8cbcc9643c37c353/binder/hard-task-gain3.ipynb?plain=1#L2483
-Indeed, across replicate lineages, slip-insert enrichment of given coding sites tends to associate positively with task complexity (OLS regressions of slip-enrichment vs. task complexity, two-tailed sign test on $n=30$ fit slopes, $p=0.016$).
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L6579-L6598
+Nonetheless, despite this amplification, we found long-ancestor control lineages to exapt comparable or greater numbers of earlier-coding sites into novel tasks (two-tailed Mann-Whitney U tests, Holm-corrected; 2-NAND $p = 0.004$, otherwise $p > 0.1$; Figure \ref{fig:enrichment:exapted}).
+So, rather than simply supplying more coding material, we hypothesized that duplication might facilitate adaptation by decoupling coding material for new tasks from coding for existing tasks \citep{ohno1970evolution}.
+To test this hypothesis, we counted \textit{sole-task} coding sites for each novel task (i.e., sites released from coding for other tasks).
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L7095-L7114
+For new lower-complexity tasks (1/2/3-NAND), slip-duplicate and the long-ancestor control recruited comparable sole-task sites (two-tailed Mann-Whitney U tests, Holm-corrected; $p > 0.2$; Figure \ref{fig:enrichment:independent}).
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L7095-L7114
+For new higher-complexity 4-NAND tasks, however, slip-duplicate lineages recruited substantially more sole-task coding sites (two-tailed Mann-Whitney U test, Holm-corrected; $p = 0.004$; RBC $r = 0.67$; $n = 27$ and $12$ lineages; Figure \ref{fig:enrichment:independent}).
+Slip duplication thus appears to promote functional decoupling of coding sites for complex traits, freeing them from coding for other tasks.
 
-One possible explanation for this observed duplication richness of coding regions is that duplications might act to ``potentiate'' genetic building blocks for later evolution of adaptive traits \citep{Ferguson2023,Quandt2015,Blount2008}.
-However, gene duplications are also hypothesized to facilitate adaptation through direct effects --- for example, by altering gene product dosage \citep{kondrashov2012gene}.
+We next set out to test whether this functional decoupling arose from preceding duplication events along lineages.
+Specifically, we sought to test whether functionally-decoupled coding sites exapted to higher-complexity 4-NAND tasks were shaped by duplication.
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/hard-task-gain3.ipynb?plain=1#L6837-L6849
+% n=7 excluded: 27 slip-duplicate lineages with 4-NAND origins (above) minus 20 paired here;
+% TODO that all 7 lack multi-task (rather than sole-task) exapted sites is not shown in notebook output
+We found, indeed, that these functionally-decoupled exaptations possessed excess duplication along their ancestry (cf. comparable multi-task sites; two-tailed Wilcoxon signed-rank test paired by lineage; $p = 0.02$; $n = 20$ lineages, excluding $n=7$ with no multi-task 4-NAND sites exapted from earlier coding material; RBC $r = 0.63$; Figure \ref{fig:enrichment:excess}).
+
+In addition to ``potentiating'' later adaptation \citep{Ferguson2023,Quandt2015,Blount2008}, however, gene duplications are also hypothesized to facilitate immediate adaptation through direct effects --- for example, by altering gene product dosage \citep{kondrashov2012gene}.
 % https://github.com/chaynes2019/AvidaGeneDupe/blob/61ea29d989ebc8ad83dcfee94f3fa556b81e3f78/binder/gain-mechanism.ipynb
 % MAM: checked, Dec 7 2026
 % https://github.com/chaynes2019/AvidaGeneDupe/blob/af35f5596906f5e2d59cd0e31e3b73f112d8a1b7/binder/gain-mechanism.ipynb?plain=1#L433
