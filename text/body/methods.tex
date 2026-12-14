@@ -85,6 +85,11 @@ Second-phase data was used for analyses of task gain by complexity class (Figure
 Adaptation outcomes shown in Figure \ref{fig:results_panels} were also derived from second-phase experiments.
 For ease of reference, Table \ref{tab:datadesign} overviews described data design.
 
+To isolate effects of genome size from point mutation supply, we also conducted second-phase control trials with net point mutation rate held constant per-genome.
+Rather than per-site substitution, these trials drew a Poisson-distributed number of substitutions (mean 0.25 substitutions, comparable to the 100-site ancestor under baseline conditions); substitutions were then applied at random positions.
+Baseline and slip-duplicate trials in this ancillary control inadvertently retained first-phase single-site indel mutation configurations (at most once per offspring, probability 0.05); on average, however, fewer than 10 such mutations were detected per lineage. % https://osf.io/emh23
+We ran 30 replicates each of baseline, long-genome, and slip-duplicate treatments for 50,000 updates, comparing outcomes at generation 340 --- the deepest generational depth reached available across all final dominant lineages (Figure \ref{fig:adaptive-evolution-rate-poisson}).
+
 For experiments incorporating the long-genome baseline control, timecourses of adaptive evolution were compared in terms of generations, rather than in terms of updates (simulation timesteps).
 This strategy was necessary to account for the long-genome controls elapsing on the order of $10\times$ fewer generations than baseline conditions, since self-replication of longer genomes consumed more simulation updates.
 In other experiments, control treatments generally elapsed at least as many generations as the slip-duplication experimental treatment, on account of comparable or shorter genome lengths.
