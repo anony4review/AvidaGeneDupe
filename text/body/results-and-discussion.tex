@@ -14,10 +14,6 @@ To test whether genome size alone could account for gene duplication's adaptive 
 \input{fig/adaptive-evolution-rate.tex}
 
 The long-genome control also outperformed adaptation under 100-site baseline conditions (Figure \ref{fig:adaptive-evolution-rate-agg}).
-% MAM: checked, Dec 7 2026
-% https://github.com/chaynes2019/AvidaGeneDupe/blob/e576c575a588721f154a24715c8a728e7c7708e1/binder/adaptive-evolution-rate2.ipynb?plain=1#L1151-L1180
-\unskip\footnote{%
-Supplemental experiments fixing point mutation at an invariant per-genome rate suggest rapid adaptive evolution in the long-genome control may stem from genome size increasing mutational supply under per-site mutation (Figure \ref{fig:adaptive-evolution-rate-poisson}).}
 However, disaggregating by task complexity reveals that genome expansion alone primarily favors simple traits.
 For traits requiring 3 or fewer NANDs, adaptation in the long-genome control matched or exceeded gene duplication when compared generation-by-generation (Figure \ref{fig:adaptive-evolution-rate}).
 % MAM: checked, Dec 9 2026
@@ -25,6 +21,12 @@ For traits requiring 3 or fewer NANDs, adaptation in the long-genome control mat
 % https://github.com/chaynes2019/AvidaGeneDupe/blob/d5ef273aaccb8a5815c52c8f8cbcc9643c37c353/binder/adaptive-evolution-rate2.ipynb?plain=1#L1219
 By contrast, the long-genome control fell short of duplication in promoting complex 4- and 5-NAND traits (Mann-Whitney U tests, endpoint generation 538, Holm-corrected across 5 complexity classes; mean 4-NAND traits 1.17 vs. 0.40, $U=177$, $p<0.0001$; mean 5-NAND traits 0.23 vs. 0.00, $U=345$, $p=0.022$; Figure \ref{fig:adaptive-evolution-rate}).
 Thus, duplication specifically advantaged complex adaptation.
+
+One primary effect of genome length, in particular, is in increasing the opportunity for point mutations to occur.
+To separate effects of genome size from mutation supply, we repeated baseline, long-genome, and slip-duplicate trials with point mutations instead applied at a fixed per-genome rate (Poisson-distributed, mean 0.25 per offspring).
+% https://github.com/chaynes2019/AvidaGeneDupe/blob/4ff07a4105ab99eec521fc613f1ee938d2880fb3/binder/adaptive-evolution-rate2.ipynb?plain=1#L1152-L1182
+Under this regime, the long-genome control no longer outpaced the baseline at any task complexity (two-tailed Mann-Whitney U tests; all $p > 0.4$), whereas slip-duplicate lineages acquired more 1- through 4-NAND traits than the long-genome control (Holm-corrected across 5 complexity classes; all $p < 0.005$; 5-NAND $p = 0.16$; Figure \ref{fig:adaptive-evolution-rate-poisson}).
+The long-genome control's advantage for simple traits thus appears attributable to increased point mutation supply, whereas duplication's adaptive benefit persisted with point mutation supply held constant.
 
 % ---
 % @AML: Moved to discussion
@@ -213,7 +215,7 @@ Another factor may be opportunity for open-ended, multi-gene composition in our 
 
 A central objective of our experimental design is not only to test whether gene duplication can facilitate adaptation, but also to identify when and how it does so.
 By examining adaptive evolution across a spectrum of trait complexity, we find that gene duplication especially drives the evolution of complex traits (Figure \ref{fig:adaptive-evolution-rate}).
-Comparison against a long-genome control confirms that this effect cannot be attributed to genome expansion alone.
+Comparison against a long-genome control confirms that this effect cannot be attributed to increased mutation supply from genome expansion alone.
 
 A key aspect of Lenski \textit{et al.}'s model of phenotypic complexity is functional overlap between defined traits, meant to reflect the tendency of biological complexity to arise by modification of existing structures and functions \citep{Lenski2003Evolutionary}.
 In this context, gene duplication's observed role in facilitating complex traits is broadly consistent with a ``building block'' model --- where duplication facilitates novel assemblages of existing components \citep{Jacob1977,Lenski2003Evolutionary}.
